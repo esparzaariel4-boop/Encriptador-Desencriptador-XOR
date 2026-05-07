@@ -4,7 +4,7 @@ def gen_llave(largo):
     llave = []
     for i in range(largo):
         llave.append(random.randint(0, 1))
-    return llave  # El return debe estar fuera del for
+    return llave  
 
 def cifrar(texto, llave):
     resultado = ""
